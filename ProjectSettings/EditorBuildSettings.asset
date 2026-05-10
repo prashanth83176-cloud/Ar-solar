@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: af9b151616ff19648bc6867d6cd324ee
+  - enabled: 1
+    path: Assets/Scenes/earth.unity
+    guid: a47f392abd3460245b5b614e066bd159
+  - enabled: 1
+    path: Assets/Scenes/jupiter.unity
+    guid: b98d8404ebfbaf94eae7742f914d505c
+  - enabled: 1
+    path: Assets/Scenes/mars.unity
+    guid: add9e3ef98175e64baa7f6fac49da9a6
+  - enabled: 1
+    path: Assets/Scenes/mercury.unity
+    guid: 7dbd853f66644264cb54f6020d6f1e5b
+  - enabled: 1
+    path: Assets/Scenes/neptune.unity
+    guid: 896541680817e4941885c8e10dfe0bc0
+  - enabled: 1
+    path: Assets/Scenes/saturn.unity
+    guid: 098357900bb3ed940a2591d1ff2f4800
+  - enabled: 1
+    path: Assets/Scenes/uranus.unity
+    guid: 7d983e2fa76da71469e2e6a38ed521d3
+  - enabled: 1
+    path: Assets/Scenes/venus.unity
+    guid: 917d3d9b5c3981e4695593c2f09fb49c
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 6ee72d15cf39dd748a13eac57397b9af,
+      type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 0465d33c6aee55f44b0237db8b0e0259,
+      type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: c199e683398494f32b4cde18e73ab731,
+      type: 2}
+    com.unity.xr.magicleap.magic_leap_settings: {fileID: 11400000, guid: 0b53a025a635a4393ba0b49822242280,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3fd4fc0127790db4bae83f7b77da8d45,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: b07c4ba7650be4c25b3d0c497e7e2bb8,
+      type: 2}
+  m_UseUCBPForAssetBundles: 0
